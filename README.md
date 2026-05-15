@@ -1,8 +1,8 @@
 # dotnet-method-detour-demo
 
-[![Linux](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-linux.yml/badge.svg)](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-linux.yml)
-[![macOS](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-mac.yml/badge.svg)](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-mac.yml)
-[![Windows](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-windows.yml/badge.svg)](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-windows.yml)
+[![Linux](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-linux.yml/badge.svg?branch=master)](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-linux.yml)
+[![macOS](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-mac.yml/badge.svg?branch=master)](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-mac.yml)
+[![Windows](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-windows.yml/badge.svg?branch=master)](https://github.com/ZiYuCai1984/dotnet-method-detour-demo/actions/workflows/test-windows.yml)
 
 `dotnet-method-detour-demo` is a minimal cross-platform demo for method detouring with `ZYC.CoreToolkit.Hook.MethodHook`.
 
