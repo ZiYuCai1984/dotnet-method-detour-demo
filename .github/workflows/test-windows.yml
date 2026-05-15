@@ -1,0 +1,30 @@
+name: test-windows
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ "master" ]
+  pull_request:
+    branches: [ "master" ]
+
+permissions:
+  contents: read
+
+jobs:
+  smoke-test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Restore
+        run: dotnet restore DotNetMethodDetourDemo.sln
+
+      - name: Build
+        run: dotnet build DotNetMethodDetourDemo.sln -c Release --no-restore
+
+      - name: Run smoke test
+        run: dotnet run --project DotNetMethodDetourDemo/DotNetMethodDetourDemo.csproj -c Release --no-build

@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+temp/
+TestResults/
+
+_bin*/
+
+*.user
+
+
+node_modules/
+.DS_Store
